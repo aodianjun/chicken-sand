@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.coldcoffee.chickensand.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"AnimalMixin",
+		"ChickenMixin",
+		"MobMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

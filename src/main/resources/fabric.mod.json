@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "chickensand",
+	"version": "${version}",
+	"name": "Chicken Sand",
+	"description": "Unfed chickens keep vanilla egg drops. Feed one a gravity block (sand, concrete powder, gravel, dragon egg, anvil...) once per in-game day and it lays that block instead. Sand is exempt: three sand feeds in a day turn the chicken into the rainbow-named '啥子' for three days. Works server-side on Minecraft 26.3.",
+	"authors": [
+		"Cold Coffee"
+	],
+	"contact": {},
+	"license": "MIT",
+	"environment": "*",
+	"mixins": [
+		"chickensand.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}
